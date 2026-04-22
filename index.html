@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Nexus Admin | Student Records</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts + Font Awesome 6 -->
+   <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<div class="admin-container">
+  <div class="admin-header">
+    <div class="title-section">
+      <h1><i class="fas fa-shield-alt" style="font-size: 1.6rem; margin-right: 8px;"></i> Admin</h1>
+    </div>
+  </div>
+
+  <!-- Stats card: total students -->
+  <div class="stats-row">
+    <div class="stat-card">
+      <div class="stat-icon"><i class="fas fa-users"></i></div>
+      <div class="stat-info">
+        <h3>total enrolled</h3>
+        <div class="count" id="totalStudentsCount">0</div>
+      </div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon"><i class="fas fa-graduation-cap"></i></div>
+      <div class="stat-info">
+        <h3>courses offered</h3>
+        <div class="count">2</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Records table -->
+  <h3 style="margin: 1rem 0 0.8rem 0; font-weight: 500; letter-spacing: -0.2px; color: #C7D2FE;"><i class="fas fa-list-ul"></i> submitted applications</h3>
+  <div class="table-wrapper">
+    <table class="records-table" id="recordsTable">
+      <thead>
+        <tr>
+          <th>Name</th><th>Father Name</th><th>Email</th><th>Phone</th><th>Nationality</th><th>Education</th><th>Course</th><th style="width: 60px;">Action</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody">
+      </tbody>
+    </table>
+  </div>
+  <div style="margin-top: 1.8rem; text-align: right; font-size: 0.7rem; color: #8A99B4;">
+  </div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/12.12.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.12.1/firebase-database-compat.js"></script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
